@@ -15,8 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 🔭 I’m currently working on my portfolio website!
-- 🌱 I’m currently learning React JS and Database Management
+- 🔭 I’m currently working on my personal website!
 - 📸 Ask me about my sports photography business!
 - 📫 How to reach me: ethanmpotts@gmail.com
 
@@ -46,22 +45,30 @@ Here are some ideas to get you started:
  ![Swagger Badge](https://img.shields.io/badge/Swagger-%230d8000?style=flat&logo=swagger)
  ![Visual Studio Code Badge](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode&logoColor=fff&style=flat)
  ![Slack Badge](https://img.shields.io/badge/Slack-4A154B?logo=slack&logoColor=fff&style=flat)
+ 
  ![Trello Badge](https://img.shields.io/badge/Trello-0052CC?logo=trello&logoColor=fff&style=flat)
+ ![AWS Badge](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+ ![Cloudflare Badge](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+ ![TanStack Badge](https://img.shields.io/badge/TanStack-FF4154?style=flat&logo=tanstack&logoColor=white)
+ ![Redis Badge](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+ ![Redux Badge](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
+ ![Sentry Badge](https://img.shields.io/badge/Sentry-362D59?style=flat&logo=sentry&logoColor=white)
+ ![Docker Badge](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+ ![Kubernetes Badge](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+ ![REST Badge](https://img.shields.io/badge/REST-4285F4?style=flat&logo=rest&logoColor=white)
+ ![Temporal Badge](https://img.shields.io/badge/Temporal-000000?style=flat&logo=temporal&logoColor=white)
+ ![Jira Badge](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 
 ## Current Projects and Learning
 
-* freeCodeCamp JavaScript Algorithms and Data Structures Certification
+* VeloRank - LetterBoxd for Professional Cycling
 
-* freeCodeCamp Relational Database
+* ethanpotts.com - Personal Website
 
-* Conference Conundrum CFB Conference Simulator 
+* pottsshotts.com - Photography Website
 
-## Completed Projects and Certifications
-
-* freeCodeCamp Responsive Web Design Certification
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=empotts&theme=transparent&hide_border=true&border_radius=8)](https://git.io/streak-stats)
-
 <p >
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=empotts&show_icons=true&theme=dark&include_all_commits=true&count_private=true" />
     &nbsp;&nbsp;
