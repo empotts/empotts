@@ -1,7 +1,6 @@
 """Generate retro-desktop SVGs for the GitHub profile README (light + dark)."""
 import sys, os
 
-OUT = sys.argv[1]
 
 THEMES = {
     "light": dict(bg="#fffcf6", fg="#1c1631", accent="#5a48e0", sky="#9cc3ff",
@@ -147,42 +146,15 @@ def bar(t, label, icon):
 </svg>'''
 
 
-def cert(t):
-    """Compact retro 'certificate' window for the MEGA Developer certificate."""
-    W, H = 560, 196
-    defs = dither("seal", 10, t["sun"], px=2)
-    x, y, w, h = 3, 3, W - 14, H - 14
-    tx = x + 150
-    chips, cx = [], tx
-    for m in ["Core", "Agents", "Product", "Takeoff"]:
-        cw = len(m) * 8 + 16
-        chips.append(f'<rect x="{cx}" y="{y+132}" width="{cw}" height="22" fill="{t["panel"]}" stroke="{t["accent"]}" stroke-width="2"/>'
-                     f'<text x="{cx+cw/2}" y="{y+147.5}" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t["accent"]}">{m}</text>')
-        cx += cw + 7
-    sx, sy = x + 76, y + 108
-    body = f'''
-  <circle cx="{sx}" cy="{sy}" r="50" fill="url(#seal)"/>
-  <circle cx="{sx}" cy="{sy}" r="50" fill="none" stroke="{t['fg']}" stroke-width="3"/>
-  <circle cx="{sx}" cy="{sy}" r="33" fill="{t['panel']}" stroke="{t['fg']}" stroke-width="2.5"/>
-  <text x="{sx}" y="{sy+1}" text-anchor="middle" font-family="{MONO}" font-size="16" font-weight="700" fill="{t['fg']}">20/20</text>
-  <text x="{sx}" y="{sy+16}" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{t['fg']}">solved</text>
-  <text x="{tx}" y="{y+70}" font-family="{MONO}" font-size="24" font-weight="700" fill="{t['fg']}">MEGA Developer</text>
-  <text x="{tx}" y="{y+94}" font-family="{MONO}" font-size="13.5" fill="{t['fg']}">Building with AI agents · Nov 20, 2026</text>
-  <text x="{tx}" y="{y+116}" font-family="{MONO}" font-size="12.5" fill="{t['accent']}">&gt; 20/20 challenges · 12/12 skill cards</text>
-  {"".join(chips)}'''
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" shape-rendering="crispEdges" role="img" aria-label="MEGA Developer certificate, completed November 20, 2026. 20 of 20 challenges solved.">
-  <defs>{defs}</defs>
-  {window(x, y, w, h, "certificate.pdf", t, body, shadow=8, bar=30)}
-</svg>'''
-
-
-for name, t in THEMES.items():
-    with open(os.path.join(OUT, f"hero-{name}.svg"), "w") as f:
-        f.write(hero(t))
-    for slug, label, icon in [("agents", "agents.log", "accent"),
-                              ("projects", "projects.app", "sun"),
-                              ("stack", "toolbox", "dusk"),
-                              ("contact", "contact.vcf", "rose")]:
-        with open(os.path.join(OUT, f"bar-{slug}-{name}.svg"), "w") as f:
-            f.write(bar(t, label, icon))
-print("ok")
+if __name__ == "__main__":
+    OUT = sys.argv[1]
+    for name, t in THEMES.items():
+        with open(os.path.join(OUT, f"hero-{name}.svg"), "w") as f:
+            f.write(hero(t))
+        for slug, label, icon in [("agents", "agents.log", "accent"),
+                                  ("projects", "projects.app", "sun"),
+                                  ("stack", "toolbox", "dusk"),
+                                  ("contact", "contact.vcf", "rose")]:
+            with open(os.path.join(OUT, f"bar-{slug}-{name}.svg"), "w") as f:
+                f.write(bar(t, label, icon))
+    print("ok")

@@ -82,6 +82,13 @@ Most of my code is now written by agents I direct, and the work I care about is 
 <br>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="GitHub activity: contributions per week over the last 12 months, streaks, and totals by year." src="assets/stats-light.svg" width="100%">
+</picture>
+
+<br>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/bar-contact-dark.svg">
   <img alt="Contact" src="assets/bar-contact-light.svg" width="100%">
 </picture>
