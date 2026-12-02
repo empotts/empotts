@@ -1,75 +1,95 @@
-### Hi there, I'm Ethan 👋
+<a href="https://ethanpotts.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img alt="Ethan Potts. Software engineer at SPS Commerce. I build tools that help suppliers get paid." src="assets/hero-light.svg" width="100%">
+  </picture>
+</a>
 
-<!--
-**empotts/empotts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on revenue recovery at SPS Commerce: retailer data in, disputes out, money back to suppliers. Before software I studied biomedical engineering. On weekends I photograph marching bands and build my own apps and games.
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bar-agents-dark.svg">
+  <img alt="Agents" src="assets/bar-agents-light.svg" width="100%">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my code is now written by agents I direct, and the work I care about is the system around them: context, tools, checks, and knowing when a result is actually right. I recently earned the [MEGA Developer certificate](https://ethanpotts.com/blog/what-i-learned-from-mega) for building with AI agents, I run my agents on an [always-on Linux box](https://ethanpotts.com/blog/Linux-Agent-Box), and right now I'm building evals for agent systems.
 
-- 🔭 I’m currently working on my personal website!
-- 📸 Ask me about my sports photography business!
-- 📫 How to reach me: ethanmpotts@gmail.com
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bar-projects-dark.svg">
+  <img alt="Projects" src="assets/bar-projects-light.svg" width="100%">
+</picture>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://ethanpotts.com">ethanpotts.com</a></b><br>
+      My personal site, built as a retro desktop with windows, apps and themes. Also works in a terminal: <code>curl ethanpotts.com</code><br>
+      <sub><code>TanStack Start</code> <code>Tailwind</code> <code>Cloudflare Workers</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://pottsshotts.com">PottsShotts</a></b><br>
+      Galleries, events and booking for my photography business.<br>
+      <sub><code>TanStack Start</code> <code>D1</code> <code>Better Auth</code> <code>Passkeys</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b><a href="https://cullmonster.ethanmpotts.workers.dev/">CullMonster</a></b><br>
+      Ingest a card, cull with the keyboard, tag and deliver. Works on plain folders with no catalog.<br>
+      <sub><code>SwiftUI</code> <code>Rust</code> <code>macOS</code></sub>
+    </td>
+    <td valign="top">
+      <b><a href="https://flip-7.ethanmpotts.workers.dev/">Lucky Seven</a></b> · <a href="https://github.com/empotts/flip-7">source</a><br>
+      A push-your-luck card game. Share a link and play with friends in real time.<br>
+      <sub><code>TanStack Start</code> <code>Durable Objects</code> <code>WebSockets</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b><a href="https://drill-sim.ethanmpotts.workers.dev/">Drill Sim</a></b><br>
+      Load a marching show and walk your own spot on the field in 3D.<br>
+      <sub><code>Three.js</code> <code>TypeScript</code></sub>
+    </td>
+    <td valign="top">
+      <b><a href="https://velorank.ethanmpotts.workers.dev/">Velorank</a></b><br>
+      Rankings for pro cyclists, built from scraped race results.<br>
+      <sub><code>TanStack Start</code> <code>D1</code> <code>R2</code> <code>Playwright</code></sub>
+    </td>
+  </tr>
+</table>
 
-## Languages
+<p align="right"><a href="https://ethanpotts.com/projects">all projects →</a></p>
 
-![C++ Badge](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white&style=flat)
-![Python Badge](https://custom-icon-badges.demolab.com/badge/Python-000.svg?logo=python-colorful)
-![Java Badge](https://custom-icon-badges.demolab.com/badge/Java-ED8B00.svg?logo=java-colorful)
-![JavaScript Badge](https://img.shields.io/badge/JavaScript-%23323330.svg?&logo=javascript&logoColor=%23F7DF1E&style=flat)
-![TypeScript Badge](https://img.shields.io/badge/TypeScript-FFFFFF?style=flat&logo=typescript)
-![CSS3 Badge](https://img.shields.io/badge/CSS-%231572B6.svg?&logo=css3&logoColor=white&style=flat) 
-![HTML5 Badge](https://img.shields.io/badge/HTML5-%23E34F26.svg?&logo=html5&logoColor=white&style=flat) 
-![MATLAB Badge](https://custom-icon-badges.demolab.com/badge/MATLAB-050c6b.svg?logo=matlab_logo)
-![R Badge](https://custom-icon-badges.demolab.com/badge/R-75aadb.svg?logo=r)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bar-stack-dark.svg">
+  <img alt="Toolbox" src="assets/bar-stack-light.svg" width="100%">
+</picture>
 
-
- 
-## Tools, Libraries, and Frameworks
-
- ![Git Badge](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=flat)
- ![GitHub Badge](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff&style=flat)
- ![Postgres Badge](https://img.shields.io/badge/PostgreSQL-FFFFFF?style=flat&logo=postgresql)
- ![React Badge](https://img.shields.io/badge/React-%2320232a.svg?&logo=react&logoColor=%2361DAFB&style=flat) 
- ![Node Badge](https://img.shields.io/badge/Node.js-%23000000?style=flat&logo=nodedotjs)
- ![RabbitMQ Badge](https://img.shields.io/badge/RabbitMQ-121213?style=flat&logo=rabbitmq)
- ![Swagger Badge](https://img.shields.io/badge/Swagger-%230d8000?style=flat&logo=swagger)
- ![Visual Studio Code Badge](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode&logoColor=fff&style=flat)
- ![Slack Badge](https://img.shields.io/badge/Slack-4A154B?logo=slack&logoColor=fff&style=flat)
- 
- ![Trello Badge](https://img.shields.io/badge/Trello-0052CC?logo=trello&logoColor=fff&style=flat)
- ![AWS Badge](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
- ![Cloudflare Badge](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
- ![TanStack Badge](https://img.shields.io/badge/TanStack-FF4154?style=flat&logo=tanstack&logoColor=white)
- ![Redis Badge](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
- ![Redux Badge](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
- ![Sentry Badge](https://img.shields.io/badge/Sentry-362D59?style=flat&logo=sentry&logoColor=white)
- ![Docker Badge](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
- ![Kubernetes Badge](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
- ![REST Badge](https://img.shields.io/badge/REST-4285F4?style=flat&logo=rest&logoColor=white)
- ![Temporal Badge](https://img.shields.io/badge/Temporal-000000?style=flat&logo=temporal&logoColor=white)
- ![Jira Badge](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-
-## Current Projects and Learning
-
-* VeloRank - LetterBoxd for Professional Cycling
-
-* ethanpotts.com - Personal Website
-
-* pottsshotts.com - Photography Website
-
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=empotts&theme=transparent&hide_border=true&border_radius=8)](https://git.io/streak-stats)
-<p >
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=empotts&show_icons=true&theme=dark&include_all_commits=true&count_private=true" />
-    &nbsp;&nbsp;
+<p align="center">
+  <img alt="TypeScript, Node, React, Vite, Tailwind, Postgres, Prisma, Redis, RabbitMQ, Docker, Kubernetes, AWS, GitHub Actions, Cloudflare, Vitest, Rust" src="https://skillicons.dev/icons?i=ts,nodejs,react,vite,tailwind,postgres,prisma,redis,rabbitmq,docker,kubernetes,aws,githubactions,cloudflare,vitest,rust&theme=dark&perline=8" height="104">
 </p>
+
+<table>
+  <tr><td><b>Backend</b></td><td><code>Temporal</code> <code>Fastify</code> <code>OpenAPI</code> <code>PostgreSQL</code> <code>Prisma</code> <code>RabbitMQ</code> <code>Redis</code> <code>Zod</code> <code>Pino</code></td></tr>
+  <tr><td><b>Frontend</b></td><td><code>React</code> <code>TanStack Start</code> <code>TanStack Query</code> <code>Vite</code> <code>Tailwind</code> <code>Zustand</code> <code>Recharts</code></td></tr>
+  <tr><td><b>Cloud</b></td><td><code>AWS (S3, Bedrock, CloudWatch)</code> <code>Cloudflare Workers</code> <code>D1</code> <code>Durable Objects</code> <code>Docker</code> <code>Kubernetes</code> <code>GitHub Actions</code></td></tr>
+  <tr><td><b>Observability</b></td><td><code>OpenTelemetry</code> <code>Prometheus</code> <code>Sentry</code> <code>Honeycomb</code></td></tr>
+  <tr><td><b>Quality</b></td><td><code>Vitest</code> <code>Playwright</code> <code>Testcontainers</code> <code>Stryker</code> <code>Biome</code> <code>knip</code></td></tr>
+  <tr><td><b>AI</b></td><td><code>Claude Code</code> <code>T3 Code</code> <code>AWS Bedrock</code> <code>Evals</code></td></tr>
+  <tr><td><b>On the side</b></td><td><code>SwiftUI</code> <code>Rust</code> <code>Three.js</code> <code>Alchemy</code> <code>Better Auth</code></td></tr>
+</table>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bar-contact-dark.svg">
+  <img alt="Contact" src="assets/bar-contact-light.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://ethanpotts.com">ethanpotts.com</a> ·
+  <a href="https://www.linkedin.com/in/ethanmpotts">LinkedIn</a> ·
+  <a href="https://pottsshotts.com">PottsShotts photography</a> ·
+  <a href="mailto:ethanmpotts@gmail.com">email</a>
+</p>
+<p align="center"><sub><code>$ curl ethanpotts.com</code></sub></p>
